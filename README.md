@@ -10,6 +10,9 @@
 </p>
 
 ---
+### Video Link
+Hardware: https://youtu.be/vv7FF0RdCX0 <br>
+App: https://youtu.be/SWeCvAonTiY
 
 ## Overview
 
